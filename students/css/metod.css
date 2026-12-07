@@ -178,11 +178,10 @@ header {
     text-align: left;
 }
 
-.resource-title {
-    font-size: 28px;
-    font-weight: bold;
-    color: #000;
-    margin: 0 0 10px 0;
+.resource-info {
+    flex: 1;
+    text-align: justify;
+    hyphens: auto;
 }
 
 .resource-subtitle {
@@ -193,7 +192,8 @@ header {
 }
 
 .description-size {
-    text-align: left;
+    text-align: justify;
+    hyphens: auto;
     font-weight: 400;
     font-size: 19px;
     color: #111;
