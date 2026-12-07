@@ -121,70 +121,190 @@ header {
 
 /*2 секція*/
 
-.description{
-	background-color: white;
-	min-height: 90vh;
-	display: block;
-	padding-top: 50px;
+.description {
+    background-color: #ffffff;
+    min-height: 90vh;
+    padding: 50px 0 80px;
 }
 
-.description-description{
-	font-weight: 700;
-	font-size: 55px;
-	color: #835325;
-	text-shadow: 1px 1px 2px #835325;
-	text-align: center;
-	margin-bottom: 40px;
+.description-description {
+    font-weight: 700;
+    font-size: 48px;
+    color: #835325;
+    text-shadow: 1px 1px 2px rgba(131, 83, 37, 0.3);
+    text-align: center;
+    margin-bottom: 45px;
 }
 
 .description-main {
-    /* ЗАЛИШАЄМО FLEX, ЯКЩО ПОТРІБНО */
-	display: flex;
-	align-items: flex-start;
-	gap: 30px;
-	max-width: 1230px;
-	margin: 0 auto;
-	padding: 0 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 20px;
 }
 
-.description-content {
-    /* Додаємо центрування вмісту */
-    text-align: center; 
-	flex: 1;
-	max-width: 100%;
+.story-card {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    background-color: #fdfbf9;
+    border: 1px solid #e6dcd2;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
 }
 
-.description-size {
-    /* Скасовуємо text-align: center, щоб текст був вирівняний по ширині */
-    text-align: justify;
-    /*...інші стилі тексту...*/
-	font-weight: 200;
-	font-size: 24px;
-	color: #000000;
-	text-shadow: none;
-	margin-top: 15px;
-	line-height: 1.5;
-	text-indent: 60px;
+.story-card.reverse {
+    flex-direction: row-reverse;
 }
 
-.description-image-container {
-    max-width: 520px; 
-    height: auto;
-    margin: 40px auto;
-    border: 5px solid #835325;
-    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4);
+.story-image {
+    flex: 0 0 40%;
+    border: 3px solid #835325;
     border-radius: 12px;
     overflow: hidden;
-    
-    /* Гарантуємо, що це блочний елемент, який можна центрувати */
-    display: block; 
+    box-shadow: 4px 4px 14px rgba(0, 0, 0, 0.18);
+    background: #fff;
 }
 
-.description-image {
+.story-image img {
     width: 100%;
     height: auto;
     display: block;
     object-fit: cover;
+}
+
+.story-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #efe5dc;
+    color: #835325;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.card-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 14px 0;
+}
+
+.card-text {
+    font-size: 18px;
+    font-weight: 400;
+    color: #2b2b2b;
+    line-height: 1.65;
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: auto;
+}
+
+.card-text:last-child {
+    margin-bottom: 0;
+}
+
+.section-heading {
+    font-size: 32px;
+    font-weight: 700;
+    color: #835325;
+    text-align: center;
+    margin: 25px 0 10px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e6dcd2;
+}
+
+.links-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.link-card {
+    background-color: #fdfbf9;
+    border: 1px solid #e6dcd2;
+    border-top: 5px solid #835325;
+    border-radius: 14px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.link-title {
+    font-size: 21px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 10px 0;
+}
+
+.link-desc {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.55;
+    margin: 0 0 20px 0;
+    text-align: justify;
+    hyphens: auto;
+}
+
+.btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.resource-btn {
+    display: inline-block;
+    text-align: center;
+    background-color: #835325;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 11px 20px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.resource-btn:hover {
+    background-color: #633d19;
+}
+
+.outline-btn {
+    background-color: transparent;
+    color: #835325;
+    border: 2px solid #835325;
+}
+
+.outline-btn:hover {
+    background-color: #835325;
+    color: #ffffff;
+}
+
+@media (max-width: 900px) {
+    .story-card,
+    .story-card.reverse {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .story-image {
+        flex: none;
+        width: 100%;
+        max-width: 550px;
+    }
+    .links-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 
